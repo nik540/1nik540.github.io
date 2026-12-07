@@ -18,6 +18,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
 console.log("Скрипт з окремого файлу!");
 
+grid.addEventListener('paste', function(e) {
+    e.preventDefault();
+    const text = (e.originalEvent || e).clipboardData.getData('text/plain');
+    document.execCommand('insertText', false, text);
+});
+
 // alert("Привет, мир!");
 
 // const editor = document.querySelector('[contenteditable="true"]');

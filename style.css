@@ -49,6 +49,8 @@ body {
 	scroll-snap-align: center;
 	overflow-y: auto;
 	height: 92vh;
+	/* height: 100dvh; */
+
 	border: 1px dashed #ece89d;
 	
 }
@@ -275,7 +277,7 @@ body {
 
 
 .text__0 {
-	border: 1px dashed #ece89d;
+	border: 0.5px dashed #ece89d;
 
 	color: #4AF6BB;
 	font-style: normal;
@@ -288,7 +290,7 @@ body {
 }
 
 .text__00 {
-	border: 1px dashed #ece89d;
+	border: 0.5px dashed #ece89d;
 
 	color: #fff;
 	font-style: normal;
